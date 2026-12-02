@@ -1,0 +1,37 @@
+[
+    {
+        "invoice_id": "101",
+        "product": "Ноутбук",
+        "price": "75000",
+        "quantity": "3",
+        "total": "225000"
+    },
+    {
+        "invoice_id": "102",
+        "product": "Десктоп",
+        "price": "120000",
+        "quantity": "2",
+        "total": "240000"
+    },
+    {
+        "invoice_id": "103",
+        "product": "Принтер",
+        "price": "18000",
+        "quantity": "1",
+        "total": "18000"
+    },
+    {
+        "invoice_id": "104",
+        "product": "Сканер",
+        "price": "15000",
+        "quantity": "1",
+        "total": "15000"
+    },
+    {
+        "invoice_id": "105",
+        "product": "Роутер",
+        "price": "7000",
+        "quantity": "1",
+        "total": "7000"
+    }
+]
